@@ -2390,7 +2390,7 @@ const chOriginalShell=shell,chOriginalRender=render;
 const chIcons={painel:'▦',lancar:'◷',relatorios:'▥',ficha:'▤',titulares:'♙',substitutos:'♧',motivos:'ⓘ',coordenadores:'⚙'};
 shell=function visualShell(content){
   let html=chOriginalShell(content);
-  html=html.replace('<nav class="nav no-print">','<nav class="nav no-print" aria-label="Menu principal"><div class="ch-brand"><span class="ch-crest">U</span><div><b>Universidade Exemplo</b><small>CARGA HORÁRIA DOCENTE</small></div></div><div class="ch-navlabel">ACOMPANHAMENTO</div>');
+  html=html.replace('<nav class="nav no-print">','<nav class="nav no-print" aria-label="Menu principal"><div class="ch-brand"><span class="ch-crest">E</span><div><b>Exemplo</b><small>CARGA HORÁRIA DOCENTE</small></div></div><div class="ch-navlabel">ACOMPANHAMENTO</div>');
   html=html.replace('<div class="system-name">','<button type="button" class="theme-button ch-mobile" id="ch-mobile" aria-label="Abrir menu">☰</button><div class="system-name">');
   html=html.replace('<span class="user-email">','<button type="button" class="theme-button ch-collapse" id="ch-collapse" aria-label="Recolher ou expandir menu">☰</button><span class="user-email">');
   html=html.replace('<div class="fields no-print">','<div class="ch-banner no-print" role="note"><b>DEMONSTRAÇÃO · DADOS FICTÍCIOS</b><span>Nada é salvo: as ações mudam só os exemplos desta página, e recarregar restaura tudo.</span></div><div class="fields no-print">');
