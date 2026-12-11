@@ -35,7 +35,7 @@ Um app web que mora dentro de uma planilha do Google:
 
 | Lançamentos | Ficha individual |
 |---|---|
-| ![Lançamento semanal e mapa do semestre](docs/lancamentos.png) | ![Ficha individual com comparativo anônimo](docs/ficha.png) |
+| ![Tela de lançar horas, com horário previsto e real do titular](docs/lancamentos.png) | ![Ficha individual de desempenho docente](docs/ficha.png) |
 
 Veja também a [ficha como sai na impressão (PDF)](docs/ficha-exemplo.pdf).
 
@@ -45,7 +45,7 @@ Veja também a [ficha como sai na impressão (PDF)](docs/ficha-exemplo.pdf).
 - **Uso só pela coordenação, sem login do professor:** foi uma escolha deliberada. O professor recebe a ficha impressa, o que mantém o sistema simples e evita expor dados de colegas.
 - **Comparativo anônimo:** o professor entende seu desempenho em relação ao grupo sem que ninguém seja identificado.
 - **Gravação segura:** `LockService` impede que dois lançamentos simultâneos se sobrescrevam, e o servidor valida semana, professor e valores antes de gravar.
-- **Um único arquivo de interface:** o mesmo `Index.html` roda no Apps Script (via `google.script.run`) e no navegador em modo demonstração.
+- **Mesma interface na demonstração:** a página em `demo/` usa a tela da versão em produção, com uma camada que troca o `google.script.run` por dados fictícios.
 
 ## Como instalar numa planilha
 
